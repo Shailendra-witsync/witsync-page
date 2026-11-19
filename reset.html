@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1B45">
+<title>Reset password | WITSYNC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-reset">
+
+<div class="topbar"><div class="wrap">
+  <ul>
+    <li class="dd"><a class="g" href="#" aria-haspopup="true">Global</a>
+      <div class="sub"><a href="#">Global</a><a href="#">Asia Pacific</a><a href="#">Middle East</a><a href="#">Europe</a></div></li>
+  </ul>
+  <ul><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul>
+</div></div>
+
+<nav><div class="wrap">
+  <a class="logo" href="index.html" aria-label="WITSYNC home">
+    <img src="images/logo.jpg" alt="WITSYNC - Let's Sync" width="132" height="44">
+  </a>
+  <ul class="menu" id="main-menu">
+    <li class="dd"><a href="index.html#about">About Us</a><div class="sub"><a href="index.html#about">About Us</a><a href="#">Management Team</a></div></li>
+    <li class="dd"><a href="index.html#services">Services</a><div class="sub"><a href="index.html#services">Accounting</a><a href="index.html#services">Taxation Advisory</a><a href="index.html#services">Business Policies &amp; Process</a><a href="index.html#services">Management Consultancy</a></div></li>
+    <li class="dd"><a href="index.html#modules">Modules</a><div class="sub"><a href="index.html#modules">E-Invoicing</a><a href="index.html#modules">KYVC</a><a href="index.html#modules">IFRS-16</a><a href="index.html#modules">Guarantees, Prepayments &amp; Security Deposit</a></div></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li class="m-only"><a class="btn" href="index.html#contact">Contact Us</a></li>
+  </ul>
+  <a class="btn" href="index.html#contact">Contact Us</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+    <span></span><span></span><span></span>
+  </button>
+</div></nav>
+
+<div class="page">
+
+  
+  <aside class="brand" aria-label="About WITSYNC">
+    <span class="orb orb-tr" aria-hidden="true"></span>
+    <span class="orb orb-bl" aria-hidden="true"></span>
+
+    <a class="mark" href="index.html" aria-label="WITSYNC home">
+      <span class="mark-tile">W</span>
+      <span class="mark-text"><b>WITSYNC</b><small>SOFT SOLUTIONS</small></span>
+    </a>
+
+    <svg class="qmark" viewBox="0 0 48 40" aria-hidden="true"><path d="M0 40V22C0 9 7 2 20 0v8c-6 1.5-9 5-9 10h9v22H0zm28 0V22c0-13 7-20 20-22v8c-6 1.5-9 5-9 10h9v22H28z" fill="currentColor"/></svg>
+    <h1>Go Green. Go Digital. Go Paperless.</h1>
+    <p class="lede">Every record, approval and invoice in one connected workspace. Less paper, more clarity.</p>
+
+    <ul class="mods steps">
+      <li><span class="num">01</span><div><b>Enter your email</b><small>Use the address linked to your WITSYNC account</small></div></li>
+      <li><span class="num">02</span><div><b>Open the reset link</b><small>We send it straight to your inbox</small></div></li>
+      <li><span class="num">03</span><div><b>Set a new password</b><small>Then sign back in to your workspace</small></div></li>
+    </ul>
+
+    <div class="brand-foot">
+      <p class="tagline">BUILDING INTANGIBLE EXCELLENCE</p>
+      <p class="copy">© 2026 WITSYNC Soft Solutions</p>
+    </div>
+  </aside>
+
+  
+  <main class="signin">
+    <span class="glow" aria-hidden="true"></span>
+
+    <div class="signin-in">
+
+      
+      <section id="reset-view" aria-labelledby="reset-title">
+        <div class="lock" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></svg>
+        </div>
+        <h2 id="reset-title">Reset password</h2>
+        <p class="lead">Enter your email address and we will send you a link to reset your password.</p>
+
+        <form class="fcard" id="reset-form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
+            <p class="err-msg" id="email-err" hidden>Enter a valid email address.</p>
+          </div>
+          <button class="submit" type="submit">Send password reset link</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="back"><a href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to login</a></p>
+      </section>
+
+      
+      <section id="sent-view" aria-labelledby="sent-title" hidden>
+        <div class="lock ok" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+        </div>
+        <h2 id="sent-title">Check your email</h2>
+        <p class="lead">If an account exists for <b id="sent-email"></b>, a password reset link is on its way.</p>
+        <div class="fcard sent-card">
+          <p>Can't find it? Check your spam folder, or send the link again.</p>
+          <button class="submit ghost" type="button" id="resend">Send the link again</button>
+          <p class="status" id="resend-status" role="status" aria-live="polite"></p>
+        </div>
+        <p class="back"><a href="login.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back to login</a></p>
+      </section>
+
+      <p class="secure">Protected workspace <i aria-hidden="true">·</i> Secure access</p>
+      <p class="help">Need help? <a href="index.html#contact">Contact support</a></p>
+    </div>
+  </main>
+
+</div>
+
+<footer>
+  <div class="main">
+    <div>
+      <a class="logo" href="index.html" aria-label="WITSYNC home">
+        <img src="images/logo-2.png" alt="WITSYNC - Let's Sync" width="132" height="44">
+      </a>
+      <address>WITSYNC is an Established Fintech Platform Specializing in Financial Compliance and Reporting, Built in Adherence With AICPA Standards (SOC 1 Type 2). Information Advisory and Business Support Function Globally Using Advanced Unique Innovative Technological Reports.</address>
+      <div class="cert">
+        <div class="cert-iso">
+          <img src="images/image-iso.png" alt="ISO certification" width="72" height="72">
+          <img src="images/image-iso-2.png" alt="ISO certification" width="72" height="72">
+        </div>
+        <img src="images/Frame_35193.png" alt="AICPA Standards" width="64" height="64">
+        <img src="images/peppol.png" alt="Peppol" width="198" height="64">
+      </div>
+    </div>
+    <div class="fr">
+      <div class="footer-actions"><a class="btn" href="index.html#contact">Get Free Consultation</a><a class="btn outline" href="tel:+0291234567">Call (02) 9123 4567</a></div>
+      <p>Phone: (02) 9123 4567<br>Fax: (02) 9123 4568<br>Email: info@witsync.com</p>
+    </div>
+    <div class="ghost" aria-hidden="true">WITSYNC</div>
+  </div>
+  <div class="legal">
+    <div><a href="#">© 2026 WITSYNC</a><a href="#">Disclaimer</a><a href="#">Data Protection</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    <p>WITSYNC is an established fintech platform specializing in financial compliance and reporting, built in adherence with AICPA standards (SOC 1 Type 2). Information provided is for general guidance only and not professional advice.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/reset.js"></script>
+</body>
+</html>

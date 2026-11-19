@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1A2259">
+<title>Resource | WITSYNC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/resource-detail.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <ul>
+    <li class="dd"><a class="g" href="#" aria-haspopup="true">Global</a>
+      <div class="sub"><a href="#">Global</a><a href="#">Asia Pacific</a><a href="#">Middle East</a><a href="#">Europe</a></div></li>
+  </ul>
+  <ul><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul>
+</div></div>
+
+<nav><div class="wrap">
+  <a class="logo" href="index.html" aria-label="WITSYNC home">
+    <img src="images/logo.svg" alt="WITSYNC - Let's Sync" width="132" height="44">
+  </a>
+  <ul class="menu" id="main-menu">
+    <li class="dd"><a href="index.html#about">About Us</a><div class="sub"><a href="index.html#about">About Us</a><a href="#">Management Team</a></div></li>
+    <li class="dd"><a href="index.html#services">Services</a><div class="sub"><a href="index.html#services">Accounting</a><a href="index.html#services">Taxation Advisory</a><a href="index.html#services">Business Policies &amp; Process</a><a href="index.html#services">Management Consultancy</a></div></li>
+    <li class="dd"><a href="index.html#modules">Modules</a><div class="sub"><a href="index.html#modules">E-Invoicing</a><a href="index.html#modules">KYVC</a><a href="index.html#modules">IFRS-16</a><a href="index.html#modules">Guarantees, Prepayments &amp; Security Deposit</a></div></li>
+    <li><a href="resources.html" class="on" aria-current="page">Resources</a></li>
+    <li class="m-only"><a class="btn" href="index.html#contact">Contact Us</a></li>
+  </ul>
+  <a class="btn" href="index.html#contact">Contact Us</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+    <span></span><span></span><span></span>
+  </button>
+</div></nav>
+
+<header class="rd-hero">
+  <div class="wrap">
+    <a class="rd-back" id="rd-back" href="resources.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Back</a>
+    <div class="rd-herorow">
+      <h1 id="rd-title">Loading…</h1>
+      <div class="rd-pills">
+        <span class="rd-pill light" id="rd-no"></span>
+        <span class="rd-pill dark" id="rd-country"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="rd-main"><div class="wrap" id="rd-body">
+
+  <section aria-labelledby="h-info">
+    <h2 id="h-info">Resource Information</h2>
+    <div class="rd-tablewrap">
+      <table class="rd-table rd-kv">
+        <thead><tr><th scope="col" id="rd-th1">Title</th><th scope="col" id="rd-th2">Resources No.</th></tr></thead>
+        <tbody id="rd-info"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-sec">
+    <h2 id="h-sec">Content Sections</h2>
+    <div class="rd-tablewrap">
+      <table class="rd-table rd-grid3">
+        <thead><tr><th scope="col">S.N.</th><th scope="col">Section Name</th><th scope="col">Content</th></tr></thead>
+        <tbody id="rd-sections"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-docs">
+    <h2 id="h-docs">Attached Documents</h2>
+    <div class="rd-tablewrap">
+      <table class="rd-table rd-grid3">
+        <thead><tr><th scope="col">S.N.</th><th scope="col">Section Name</th><th scope="col">Content</th></tr></thead>
+        <tbody id="rd-docs"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-refs">
+    <h2 id="h-refs">References</h2>
+    <div class="rd-tablewrap">
+      <table class="rd-table rd-grid3">
+        <thead><tr><th scope="col">S.N.</th><th scope="col">Section Name</th><th scope="col">Content</th></tr></thead>
+        <tbody id="rd-refs"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="rd-actions">
+    <div class="rd-share">
+      <button class="rd-btn" id="rd-share-btn" type="button" aria-haspopup="true" aria-expanded="false">Share
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="rd-menu" id="rd-share-menu" role="menu" hidden>
+        <button type="button" role="menuitem" data-share="copy">Copy link</button>
+        <a role="menuitem" data-share="email" href="#">Email</a>
+        <a role="menuitem" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a role="menuitem" data-share="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <button class="rd-btn primary" id="rd-pdf" type="button">Download PDF</button>
+  </div>
+  <p class="rd-sr" id="rd-toast" role="status" aria-live="polite"></p>
+
+</div></main>
+
+<footer>
+  <div class="main">
+    <div>
+      <a class="logo" href="index.html" aria-label="WITSYNC home">
+        <img src="images/logo-2.png" alt="WITSYNC - Let's Sync" width="132" height="44">
+      </a>
+      <address>Building intangible Excellence landscape in Education, Information Advisory and Business Support Function globally using advanced unique innovative technological features.</address>
+      <div class="cert">
+        <div class="cert-iso">
+          <img src="images/image-iso.png" alt="ISO certification" width="72" height="72">
+          <img src="images/image-iso-2.png" alt="ISO certification" width="72" height="72">
+        </div>
+        <img src="images/Frame_35193.png" alt="AICPA Standards" width="64" height="64">
+        <img src="images/peppol.png" alt="Peppol" width="198" height="64">
+      </div>
+    </div>
+    <div class="fr">
+      <div class="footer-actions"><a class="btn" href="index.html#contact">Get Free Consultation</a><a class="btn outline" href="tel:+0291234567">Call (02) 9123 4567</a></div>
+      <p>Phone: (02) 9123 4567<br>Fax: (02) 9123 4568<br>Email: info@witsync.com</p>
+    </div>
+    <div class="ghost" aria-hidden="true">WITSYNC</div>
+  </div>
+  <div class="legal">
+    <div><a href="#">© 2026 WITSYNC</a><a href="#">Disclaimer</a><a href="#">Data Protection</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    <p>WITSYNC is an established fintech platform specializing in financial compliance and reporting, built in adherence with AICPA standards (SOC 1 Type 2). Information provided is for general guidance only and not professional advice.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/resources-data.js"></script>
+<script src="js/resource.js"></script>
+</body>
+</html>
