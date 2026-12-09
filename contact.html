@@ -10,9 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/custom.css">
-<link rel="stylesheet" href="css/contact.css">
 </head>
-<body>
+<body class="is-contact">
 
 <div class="topbar"><div class="wrap">
   <ul>
@@ -29,7 +28,7 @@
   <ul class="menu" id="main-menu">
     <li class="dd"><a href="about.html">About Us</a><div class="sub"><a href="about.html">About Us</a><a href="#">Management Team</a></div></li>
     <li class="dd"><a href="index.html#services">Services</a><div class="sub"><a href="index.html#services">Accounting</a><a href="index.html#services">Taxation Advisory</a><a href="index.html#services">Business Policies &amp; Process</a><a href="index.html#services">Management Consultancy</a></div></li>
-    <li class="dd"><a href="index.html#modules">Modules</a><div class="sub"><a href="e-invoicing.html">E-Invoicing</a><a href="kyvc.html">KYVC</a><a href="ifrs.html">IFRS-16</a><a href="index.html#modules">Guarantees, Prepayments &amp; Security Deposit</a></div></li>
+    <li class="dd"><a href="index.html#modules">Modules</a><div class="sub"><a href="e-invoicing.html">UAE E-Invoicing</a><a href="oman-e-invoicing.html">Oman E-Invoicing</a><a href="kyvc.html">KYVC</a><a href="ifrs.html">IFRS-16</a><a href="index.html#modules">Guarantees, Prepayments &amp; Security Deposit</a></div></li>
     <li><a href="resources.html">Resources</a></li>
     <li class="m-only"><a class="btn" href="contact.html">Contact Us</a></li>
   </ul>
@@ -42,12 +41,18 @@
 <header class="pg-contact"><div class="wrap">
   <div><h1>Let's Build Better Financial Systems Together</h1><p>From IFRS 16 and e-invoicing to KYVC and compliance operations, WITSYNC helps businesses simplify complex financial workflows with structured, scalable solutions.</p></div>
   <form class="pg-card" id="contact-form" novalidate>
-    <div><label for="n">Full Name</label><input id="n" name="name" required placeholder="Jane Smith" autocomplete="name"></div>
+    <div class="pg-row">
+      <div><label for="n">Full Name</label><input id="n" name="name" required placeholder="Jane Smith" autocomplete="name"></div>
+      <div><label for="p">Phone</label><input id="p" name="phone" type="tel" placeholder="(+02) 9123 4567" autocomplete="tel"></div>
+    </div>
     <div><label for="e">Email Address</label><input id="e" name="email" type="email" required placeholder="janesmith@gmail.com" autocomplete="email"></div>
     <div><label for="c">Country</label><select id="c" name="country" autocomplete="country-name"><option>Dubai</option><option>India</option><option>United Arab Emirates</option><option>Other</option></select></div>
-    <div><label for="m">Message</label><textarea id="m" name="message" placeholder="To better assist you, please describe what you need help with."></textarea></div>
-    <small>By submitting this form, you agree to our Privacy Policy and consent to the collection and use of your personal information for the purpose of responding to your inquiry. Your details will be kept confidential and will not be shared with third parties except as required by law.</small>
-    <button class="btn" type="submit">Contact</button>
+    <div><label for="m">Message</label><textarea id="m" name="message" placeholder="To better assist you, please describe  in short about how can we help..."></textarea></div>
+    <small>By Submitting This Form, You Agree To Our Privacy Policy And Consent To The Collection And Use Of Your Personal Information For The Purpose Of Responding To Your Inquiry. You Also Agree That We May Contact You Via Phone, Email, Or SMS Regarding Your Request. Your Details Will Be Kept Confidential And Will Not Be Shared With Third Parties Except As Required By Law.</small>
+    <div class="pg-actions">
+      <button class="btn" type="submit">Contact</button>
+      <a class="btn outline" href="tel:+0291234567">Call (02) 9123 4567</a>
+    </div>
     <p class="status" role="status" aria-live="polite"></p>
   </form>
 </div></header>
@@ -56,10 +61,10 @@
   <span class="label">Office Locations</span><h2>We are serving in two distinct locations</h2>
   <div class="pg-locbox">
     <div class="pg-offices">
-      <article class="pg-office"><h3>India Office <em>Home Branch</em></h3><p>Delhi Head Office -40B, Ground Floor, LP Block, Maurya Enclave, Pitam Pura, Delhi-110088, India</p></article>
-      <article class="pg-office"><h3>UAE Office <em>Main Branch</em></h3><p>Business Center, Al Shmookh Building, UAQ Free Trade Zones, Umm Al Quwain, United Arab Emirates</p></article>
+      <article class="pg-office" tabindex="0"><h3>India Office <em>Home Branch</em></h3><p>Delhi Head Office -40B<br>Ground Floor,LP Block,<br>Maurya Enclave, Pitam Pura,<br>Delhi-110088,India</p></article>
+      <article class="pg-office" tabindex="0"><h3>UAE Office <em>Main Branch</em></h3><p>Business Center, Al Shmookh Building,<br>UAQ Free Trade Zones,<br>Umm Al Quwain,<br>United Arab Emirates</p></article>
     </div>
-    <div class="pg-map" role="img" aria-label="Map with a pin marking the office location" style="background-image:url('images/map-pin.png')"></div>
+    <div class="pg-map" role="img" aria-label="Map with a pin marking the office location" style="background-image:url('images/map-pin.jpg')"></div>
   </div>
 </div></section>
 

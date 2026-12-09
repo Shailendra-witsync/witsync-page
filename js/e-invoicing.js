@@ -4,10 +4,11 @@
 
   var dg = $('#e2-dg');
   if (dg) {
+    var TA = dg.getAttribute('data-ta') || 'FTA', TAN = dg.getAttribute('data-tan') || 'Federal Tax Authority';
     var N = { sup: [0, 0, 192, 90, 'C1', 'Supplier', ['Creates the invoice']], sml: [264, 10, 190, 72, '', 'SML · SMP', ['Address registry and capability', 'lookup'], 1],
       buy: [526, 0, 192, 90, 'C4', 'Buyer', ['Receiver']], snd: [0, 148, 192, 90, 'C2', 'Sender ASP', ['Peppol-certified service provider']],
       op: [264, 165, 190, 72, '', 'OpenPeppol network', ['XML invoice data'], 1], rcv: [526, 148, 192, 90, 'C3', 'Receiver ASP', ['Peppol-certified service provider']],
-      fta: [264, 327, 190, 90, 'C5', 'FTA', ['Federal Tax Authority']] };
+      fta: [264, 327, 190, 90, 'C5', TA, [TAN]] };
     var E = { sup: ['M96 90V148', 'Invoice data', 108, 124], look: ['M182 148C190 70 215 46 264 46', 'Lookup', 222, 108], op1: ['M192 201H264'], op2: ['M454 201H526'],
       buy: ['M622 148V90', 'Invoice data', 634, 124], mls: ['M545 240C460 305 260 305 180 240', 'MLS', 355, 282], tl: ['M96 238V345Q96 377 129 377H264', 'TDD', 106, 318],
       tr: ['M622 238V345Q622 377 589 377H454', 'TDD', 636, 318], ret: ['M96 148V90'] };
@@ -18,7 +19,7 @@
         ['XML invoice exchanged', 'The XML invoice travels over the OpenPeppol network to the Receiver ASP.', ['snd', 'op', 'rcv'], ['op1', 'op2']],
         ['Delivered to buyer', 'The Receiver ASP validates the invoice and delivers it to the buyer.', ['rcv', 'buy'], ['buy']],
         ['Message level status', 'The Receiver ASP returns a Message Level Status (MLS) to the Sender ASP.', ['snd', 'rcv'], ['mls']],
-        ['Tax data document reported', 'The Tax Data Document (TDD) is reported to the FTA.', ['snd', 'rcv', 'fta'], ['tl', 'tr']]],
+        ['Tax data document reported', 'The Tax Data Document (TDD) is reported to the ' + TA + '.', ['snd', 'rcv', 'fta'], ['tl', 'tr']]],
       bad: [['Invoice data sent', SP, ['sup', 'snd'], ['sup']], ['Validation unsuccessful', 'The Sender ASP finds errors during validation, so the invoice is not exchanged.', [], [], 'fail'],
         ['Returned for correction', 'The invoice is returned to the supplier so the errors can be corrected and resubmitted.', [], ['ret'], 'fail']]
     };
@@ -61,14 +62,32 @@
   var lb = $('#e2-lb');
   if (track) {
     var cards = [].slice.call(track.children), act = 2, mq = window.matchMedia('(min-width:1101px)');
+    var CN = cards.length, prevD = [];
+    var dist = function (i) {
+      var d = ((i - act) % CN + CN) % CN;           /* 0..N-1 */
+      if (d > CN / 2) d -= CN;                      /* shortest way round (loop) */
+      return Math.max(-3, Math.min(3, d));
+    };
     var layout = function () {
-      if (!mq.matches) { track.classList.remove('cf'); cards.forEach(function (c) { c.removeAttribute('data-d'); }); return; }
+      if (!mq.matches) { track.classList.remove('cf'); cards.forEach(function (c) { c.removeAttribute('data-d'); }); prevD = []; return; }
       track.classList.add('cf');
-      cards.forEach(function (c, i) { c.setAttribute('data-d', Math.max(-3, Math.min(3, i - act))); });
+      var jumped = [];
+      cards.forEach(function (c, i) {
+        var d = dist(i);
+        /* card wrapping from one hidden edge to the other: move it without animating */
+        if (prevD[i] !== undefined && Math.abs(d - prevD[i]) > 3) { c.style.transition = 'none'; jumped.push(c); }
+        c.setAttribute('data-d', d); prevD[i] = d;
+      });
+      if (jumped.length) { void track.offsetWidth; jumped.forEach(function (c) { c.style.transition = ''; }); }
     };
     var step = function (d) {
-      if (track.classList.contains('cf')) { act = Math.max(0, Math.min(cards.length - 1, act + d)); layout(); }
-      else { var c = track.firstElementChild; track.scrollBy({ left: d * (c.offsetWidth + 16), behavior: 'smooth' }); }
+      if (track.classList.contains('cf')) { act = ((act + d) % CN + CN) % CN; layout(); }
+      else {
+        var c = track.firstElementChild, max = track.scrollWidth - track.clientWidth - 4;
+        if (d > 0 && track.scrollLeft >= max) track.scrollTo({ left: 0, behavior: 'smooth' });
+        else if (d < 0 && track.scrollLeft <= 4) track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+        else track.scrollBy({ left: d * (c.offsetWidth + 16), behavior: 'smooth' });
+      }
     };
     $('#e2-cp').addEventListener('click', function () { step(-1); });
     $('#e2-cn').addEventListener('click', function () { step(1); });

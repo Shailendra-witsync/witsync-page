@@ -3,157 +3,94 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0B1B45">
+<meta name="theme-color" content="#4598C1">
 <title>Sign in | WITSYNC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/auth-fit.css">
 </head>
-<body class="is-login">
+<body class="is-signin is-fit">
 
-<div class="topbar"><div class="wrap">
-  <ul>
-    <li class="dd"><a class="g" href="#" aria-haspopup="true">Global</a>
-      <div class="sub"><a href="#">Global</a><a href="#">Asia Pacific</a><a href="#">Middle East</a><a href="#">Europe</a></div></li>
-  </ul>
-  <ul><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul>
-</div></div>
+<div class="lg-page">
 
-<nav><div class="wrap">
-  <a class="logo" href="index.html" aria-label="WITSYNC home">
-    <img src="images/logo.jpg" alt="WITSYNC - Let's Sync" width="132" height="44">
-  </a>
-  <ul class="menu" id="main-menu">
-    <li class="dd"><a href="index.html#about">About Us</a><div class="sub"><a href="index.html#about">About Us</a><a href="#">Management Team</a></div></li>
-    <li class="dd"><a href="index.html#services">Services</a><div class="sub"><a href="index.html#services">Accounting</a><a href="index.html#services">Taxation Advisory</a><a href="index.html#services">Business Policies &amp; Process</a><a href="index.html#services">Management Consultancy</a></div></li>
-    <li class="dd"><a href="index.html#modules">Modules</a><div class="sub"><a href="index.html#modules">E-Invoicing</a><a href="index.html#modules">KYVC</a><a href="index.html#modules">IFRS-16</a><a href="index.html#modules">Guarantees, Prepayments &amp; Security Deposit</a></div></li>
-    <li><a href="resources.html">Resources</a></li>
-    <li class="m-only"><a class="btn" href="index.html#contact">Contact Us</a></li>
-  </ul>
-  <a class="btn" href="index.html#contact">Contact Us</a>
-  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
-    <span></span><span></span><span></span>
-  </button>
-</div></nav>
+  <!-- Left: brand panel -->
+  <aside class="lg-brand" aria-label="About WITSYNC">
+    <a class="lg-logo" href="index.html" aria-label="WITSYNC home">
+      <img src="images/logo.svg" alt="WITSYNC - Let's Sync" width="132" height="44">
+    </a>
 
-<div class="page">
+    <p class="lg-pill"><i aria-hidden="true"></i>Human - Centric Fintech Software</p>
+    <h1>Where human insight meets intelligent technology</h1>
+    <p class="lg-lede">One connected ecosystem of purpose-built modules, designed around people, powered by technology, and built for better business decisions.</p>
 
-  
-  <aside class="brand" aria-label="About WITSYNC">
-    <span class="orb orb-tr" aria-hidden="true"></span>
-    <span class="orb orb-bl" aria-hidden="true"></span>
+    <svg class="lg-net" viewBox="0 0 565 350" role="img" aria-label="WITSYNC modules connected into one ecosystem" fill="none">
+      <g class="node"><path d="M287 28V340"/><rect x="226.5" y="1" width="121" height="26" rx="13"/><text x="287" y="18">IAS &amp; E-Invoicing</text></g>
+      <g class="node"><path d="M82 125C100 230 287 220 287 340"/><rect x="0" y="99" width="165" height="26" rx="13"/><text x="82.5" y="116">Document Management</text></g>
+      <g class="node"><path d="M224 125C224 220 287 230 287 340"/><rect x="195.5" y="99" width="57" height="26" rx="13"/><text x="224" y="116">KYVC</text></g>
+      <g class="node"><path d="M362 125C362 220 287 230 287 340"/><rect x="305" y="99" width="114" height="26" rx="13"/><text x="362" y="116">GPS &amp; Advisory</text></g>
+      <g class="node"><path d="M495 125C480 230 287 220 287 340"/><rect x="427" y="99" width="136" height="26" rx="13"/><text x="495" y="116">Lease Management</text></g>
+    </svg>
 
-    <p class="eyebrow"><i></i>THE HUMAN-CENTRIC FINTECH ECOSYSTEM</p>
-    <h1>Where human insight meets intelligent technology.</h1>
-    <p class="lede">One connected workspace for the people, processes and decisions that move your business forward.</p>
-
-    <div class="duo">
-      <div class="duo-bar" aria-hidden="true"></div>
-      <div class="duo-body">
-        <div class="duo-row"><span>HUMAN INSIGHT</span><em aria-hidden="true">×</em><span>INTELLIGENT TECHNOLOGY</span></div>
-        <p>Designed around how people work. Engineered for what businesses need.</p>
-      </div>
-    </div>
-
-    <ul class="mods">
-      <li><span class="num">01</span><div><b>IAS &amp; E-Invoicing</b><small>Connected accounting and compliant invoicing</small></div></li>
-      <li><span class="num">02</span><div><b>KYVC</b><small>Know your vendors and customers</small></div></li>
-      <li><span class="num">03</span><div><b>Document Management</b><small>Organized, accessible business records</small></div></li>
-      <li><span class="num">04</span><div><b>Lease Management</b><small>Clarity across assets and obligations</small></div></li>
-      <li><span class="num">05</span><div><b>GPS</b><small>Smarter governance and process control</small></div></li>
-      <li><span class="num">06</span><div><b>Professional Advisory</b><small>Expertise that complements technology</small></div></li>
-    </ul>
-
-    <div class="brand-foot">
-      <p class="tagline">BUILDING INTANGIBLE EXCELLENCE</p>
-      <p class="copy">© 2026 WITSYNC Soft Solutions</p>
+    <div class="lg-foot">
+      <div><b>Building intangible excellence</b><span>Through the intersection of human &amp; technology</span></div>
+      <p><i aria-hidden="true"></i>Connected . Secure . Human-centric</p>
     </div>
   </aside>
 
-  
-  <main class="signin">
-    <span class="glow" aria-hidden="true"></span>
+  <!-- Right: sign in -->
+  <main class="lg-main">
+    <div class="lg-wrap">
+      <h2>Welcome Back <span aria-hidden="true">😇</span></h2>
+      <p class="lg-sub">Sign in to your WITSYNC workspace &amp; pick up right where you left off.</p>
 
-    <div class="signin-in">
-      <div class="lock" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/></svg>
-      </div>
-      <h2>Welcome back</h2>
-      <p class="lead">Sign in to your WITSYNC workspace</p>
-
-      <form class="fcard" id="login-form" novalidate>
-        <div class="field">
-          <label for="email">Email address</label>
-          <input id="email" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
+      <form id="login-form" class="lg-form" novalidate>
+        <div class="lg-field">
+          <label for="email">Work email address <em>*</em></label>
+          <div class="lg-input">
+            <svg class="lead-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            <input id="email" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
+          </div>
           <p class="err-msg" id="email-err" hidden>Enter a valid email address.</p>
         </div>
 
-        <div class="field">
-          <label for="password">Password</label>
-          <div class="pw">
+        <div class="lg-field">
+          <label for="password">Password <em>*</em></label>
+          <div class="lg-input pw">
             <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="6" required>
             <button class="eye" type="button" aria-label="Show password" aria-pressed="false">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg class="i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.5 10.5 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7a9.8 9.8 0 0 0 4.4-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+              <svg class="i-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
             </button>
           </div>
           <p class="err-msg" id="pw-err" hidden>Password must be at least 6 characters.</p>
         </div>
 
-        <div class="field cap">
+        <div class="lg-opts">
+          <label class="lg-check"><input type="checkbox" name="remember"><span>Remember me</span></label>
+          <a class="lg-forgot" href="forgot-password.html">Forgot Password</a>
+        </div>
+
+        <div class="lg-field">
           <div class="captcha">
-            
             <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" data-callback="onCaptchaOk" data-expired-callback="onCaptchaExpired"></div>
           </div>
           <p class="err-msg" id="cap-err" hidden>Please confirm you are not a robot.</p>
         </div>
 
-        <div class="opts">
-          <label class="check"><input type="checkbox" name="remember"><span>Remember me</span></label>
-          <a class="forgot" href="reset.html">Forgot password?</a>
-        </div>
-
-        <button class="submit" type="submit">Sign in to WITSYNC</button>
+        <button class="submit is-idle" type="submit" aria-disabled="true">Login</button>
         <p class="status" role="status" aria-live="polite"></p>
       </form>
 
-      <p class="secure">Protected workspace <i aria-hidden="true">·</i> Secure access</p>
-      <p class="help">Need help? <a href="index.html#contact">Contact support</a></p>
+      <p class="lg-new">New to WITSYNC ? <a href="contact.html?topic=access">Request workspace access</a></p>
     </div>
+    <p class="lg-copy">© 2026 WITSYNC Soft Solutions FZE</p>
   </main>
 
 </div>
 
-<footer>
-  <div class="main">
-    <div>
-      <a class="logo" href="index.html" aria-label="WITSYNC home">
-        <img src="images/logo-2.png" alt="WITSYNC - Let's Sync" width="132" height="44">
-      </a>
-      <address>WITSYNC is an Established Fintech Platform Specializing in Financial Compliance and Reporting, Built in Adherence With AICPA Standards (SOC 1 Type 2). Information Advisory and Business Support Function Globally Using Advanced Unique Innovative Technological Reports.</address>
-      <div class="cert">
-        <div class="cert-iso">
-          <img src="images/image-iso.png" alt="ISO certification" width="72" height="72">
-          <img src="images/image-iso-2.png" alt="ISO certification" width="72" height="72">
-        </div>
-        <img src="images/Frame_35193.png" alt="AICPA Standards" width="64" height="64">
-        <img src="images/peppol.png" alt="Peppol" width="198" height="64">
-      </div>
-    </div>
-    <div class="fr">
-      <div class="footer-actions"><a class="btn" href="index.html#contact">Get Free Consultation</a><a class="btn outline" href="tel:+0291234567">Call (02) 9123 4567</a></div>
-      <p>Phone: (02) 9123 4567<br>Fax: (02) 9123 4568<br>Email: info@witsync.com</p>
-    </div>
-    <div class="ghost" aria-hidden="true">WITSYNC</div>
-  </div>
-  <div class="legal">
-    <div><a href="#">© 2026 WITSYNC</a><a href="#">Disclaimer</a><a href="#">Data Protection</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
-    <p>WITSYNC is an established fintech platform specializing in financial compliance and reporting, built in adherence with AICPA standards (SOC 1 Type 2). Information provided is for general guidance only and not professional advice.</p>
-  </div>
-</footer>
-
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-<script src="js/site.js"></script>
 <script src="js/login.js"></script>
 </body>
 </html>
