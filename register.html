@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4598C1">
+<title>Register your business | WITSYNC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/auth-extra.css">
+<link rel="stylesheet" href="css/auth-fit.css">
+</head>
+<body class="is-signin is-fit">
+
+<div class="lg-page">
+
+  <!-- Left: brand panel -->
+  <aside class="lg-brand" aria-label="About WITSYNC">
+    <a class="lg-logo" href="index.html" aria-label="WITSYNC home">
+      <img src="images/logo.svg" alt="WITSYNC - Let's Sync" width="132" height="44">
+    </a>
+
+    <p class="lg-pill"><i aria-hidden="true"></i>Human - Centric Fintech Software</p>
+    <h1>Set up your business on one connected workspace</h1>
+    <p class="lg-lede">Register your company and an authorised person. Once verified, your team gets access to every WITSYNC module.</p>
+
+    <svg class="lg-net" viewBox="0 0 565 350" role="img" aria-label="WITSYNC modules connected into one ecosystem" fill="none">
+      <g class="node"><path d="M287 28V340"/><rect x="226.5" y="1" width="121" height="26" rx="13"/><text x="287" y="18">IAS &amp; E-Invoicing</text></g>
+      <g class="node"><path d="M82 125C100 230 287 220 287 340"/><rect x="0" y="99" width="165" height="26" rx="13"/><text x="82.5" y="116">Document Management</text></g>
+      <g class="node"><path d="M224 125C224 220 287 230 287 340"/><rect x="195.5" y="99" width="57" height="26" rx="13"/><text x="224" y="116">KYVC</text></g>
+      <g class="node"><path d="M362 125C362 220 287 230 287 340"/><rect x="305" y="99" width="114" height="26" rx="13"/><text x="362" y="116">GPS &amp; Advisory</text></g>
+      <g class="node"><path d="M495 125C480 230 287 220 287 340"/><rect x="427" y="99" width="136" height="26" rx="13"/><text x="495" y="116">Lease Management</text></g>
+    </svg>
+
+    <div class="lg-foot">
+      <div><b>Building intangible excellence</b><span>Through the intersection of human &amp; technology</span></div>
+      <p><i aria-hidden="true"></i>Connected . Secure . Human-centric</p>
+    </div>
+  </aside>
+
+  <!-- Right -->
+  <main class="lg-main">
+    <div class="lg-wrap wide">
+
+      <section id="form-view" aria-labelledby="reg-title">
+        <h2 id="reg-title">Register your business</h2>
+        <p class="lg-sub">Three quick steps. We verify your details before your workspace is activated.</p>
+
+        <ol class="lg-steps" id="steps" aria-label="Registration progress">
+          <li data-s="1" class="is-on" aria-current="step"><b>1</b><span>Company</span></li>
+          <li class="line" aria-hidden="true"></li>
+          <li data-s="2"><b>2</b><span>Authorised person</span></li>
+          <li class="line" aria-hidden="true"></li>
+          <li data-s="3"><b>3</b><span>Verification</span></li>
+        </ol>
+
+        <form id="register-form" class="lg-form" novalidate>
+
+          <!-- Step 1 -->
+          <div class="lg-step" data-step="1">
+            <div class="lg-row">
+              <div class="lg-field">
+                <label for="country">Country of incorporation <em>*</em></label>
+                <div class="lg-input"><select id="country" name="country" required><option value="">Select country</option><option>India</option><option>United Arab Emirates</option><option>Saudi Arabia</option><option>Qatar</option><option>Oman</option><option>Kuwait</option><option>Bahrain</option><option>Singapore</option><option>Australia</option><option>United Kingdom</option><option>United States</option><option>Other</option></select></div>
+                <p class="err-msg" hidden>Select your country of incorporation.</p>
+              </div>
+              <div class="lg-field">
+                <label for="gaap">Primary applicable GAAP <em>*</em></label>
+                <div class="lg-input"><select id="gaap" name="gaap" required><option value="">Select GAAP</option><option>IFRS</option><option>US GAAP</option><option>Ind AS</option><option>UK GAAP</option><option>Other</option></select></div>
+                <p class="err-msg" hidden>Select the primary applicable GAAP.</p>
+              </div>
+            </div>
+            <p class="lg-hint" style="margin-top:-6px">Choose the country carefully. It cannot be changed after you register.</p>
+            <div class="lg-field">
+              <label for="entity">Legal entity name <em>*</em></label>
+              <div class="lg-input plain"><input id="entity" name="entity" type="text" placeholder="As written on your incorporation certificate" autocomplete="organization" required></div>
+              <p class="err-msg" hidden>Enter the legal entity name.</p>
+            </div>
+            <div class="lg-field">
+              <label for="address">Registered address <em>*</em></label>
+              <div class="lg-input plain"><input id="address" name="address" type="text" placeholder="Street, city, postal code" autocomplete="street-address" required></div>
+              <p class="err-msg" hidden>Enter the registered address.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="lg-step" data-step="2" hidden>
+            <div class="lg-row">
+              <div class="lg-field">
+                <label for="pname">Full name <em>*</em></label>
+                <div class="lg-input plain"><input id="pname" name="pname" type="text" placeholder="Full name" autocomplete="name" required></div>
+                <p class="err-msg" hidden>Enter the authorised person’s name.</p>
+              </div>
+              <div class="lg-field">
+                <label for="designation">Designation <em>*</em></label>
+                <div class="lg-input plain"><input id="designation" name="designation" type="text" placeholder="e.g. Finance Director" autocomplete="organization-title" required></div>
+                <p class="err-msg" hidden>Enter the designation.</p>
+              </div>
+            </div>
+            <div class="lg-row">
+              <div class="lg-field">
+                <label for="gender">Gender <em>*</em></label>
+                <div class="lg-input"><select id="gender" name="gender" required><option value="">Select</option><option>Male</option><option>Female</option><option>Prefer not to say</option></select></div>
+                <p class="err-msg" hidden>Select a gender.</p>
+              </div>
+              <div class="lg-field">
+                <label for="dob">Date of birth <em>*</em></label>
+                <div class="lg-input plain"><input id="dob" name="dob" type="date" autocomplete="bday" required></div>
+                <p class="err-msg" hidden>Enter a valid date of birth. You must be 18 or older.</p>
+              </div>
+            </div>
+            <div class="lg-field">
+              <label for="pemail">Work email address <em>*</em></label>
+              <div class="lg-input plain"><input id="pemail" name="pemail" type="email" placeholder="name@company.com" autocomplete="email" required></div>
+              <p class="err-msg" hidden>Enter a valid email address.</p>
+            </div>
+            <div class="lg-field" role="radiogroup" aria-labelledby="admin-q">
+              <label id="admin-q">Will you operate with admin rights? <em>*</em></label>
+              <div class="lg-seg">
+                <label><input type="radio" name="admin" value="yes"><span>Yes</span></label>
+                <label><input type="radio" name="admin" value="no"><span>No</span></label>
+              </div>
+              <p class="err-msg" hidden>Choose Yes or No.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="lg-step" data-step="3" hidden>
+            <div class="lg-field">
+              <label for="cert-btn" id="cert-l">Company incorporation certificate <em>*</em></label>
+              <div class="lg-file" id="cert-box">
+                <input id="cert" name="cert" type="file" accept=".doc,.docx,.pdf,.zip" aria-labelledby="cert-l" hidden>
+                <span id="cert-name">Drop a file here or browse. DOC, DOCX, PDF or ZIP, up to 10 MB.</span>
+                <button type="button" id="cert-btn">Browse</button>
+              </div>
+              <p class="err-msg" id="cert-err" hidden>Upload your incorporation certificate (DOC, DOCX, PDF or ZIP, up to 10 MB).</p>
+            </div>
+
+            <div class="lg-checks">
+              <div><label class="lg-check top"><input type="checkbox" name="c1"><span>The company name on the uploaded certificate matches the legal entity name.</span></label><p class="err-msg" hidden>Confirm to continue.</p></div>
+              <div><label class="lg-check top"><input type="checkbox" name="c2"><span>I am authorised, under my company’s policies and procedures, to register the company for WITSYNC.</span></label><p class="err-msg" hidden>Confirm to continue.</p></div>
+              <div><label class="lg-check top"><input type="checkbox" name="c3"><span>I agree to the WITSYNC <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>.</span></label><p class="err-msg" hidden>Agree to continue.</p></div>
+            </div>
+
+            <div class="lg-field">
+              <div class="captcha"><div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div></div>
+              <p class="err-msg" id="cap-err" hidden>Please confirm you are not a robot.</p>
+            </div>
+          </div>
+
+          <div class="lg-actions">
+            <button class="submit ghost" type="button" id="back" hidden>Back</button>
+            <button class="submit" type="submit" id="next">Next</button>
+          </div>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="lg-new">Already have an account? <a href="login.html">Sign in</a></p>
+      </section>
+
+      <section id="done-view" aria-labelledby="done-title" hidden>
+        <div class="lg-badge ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 id="done-title">Registration received</h2>
+        <p class="lg-sub">We are verifying your details. Once your workspace is activated we will email <b id="done-email"></b>.</p>
+        <a class="submit" href="login.html">Back to sign in</a>
+      </section>
+
+    </div>
+    <p class="lg-copy">© 2026 WITSYNC Soft Solutions FZE</p>
+  </main>
+
+</div>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="js/register.js"></script>
+</body>
+</html>
